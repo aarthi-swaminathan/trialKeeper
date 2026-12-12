@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+<header><h1>Trialkeeper</h1><div><button id="scan" class="ghost">Scan inbox</button><button id="add" class="ghost">+ Add</button></div></header>
+<p id="sum"></p>
+<div id="found" hidden></div>
+<form id="form" hidden>
+  <input id="name" placeholder="Service (e.g. Netflix)" required>
+  <div class="row">
+    <select id="cur"><option>₹</option><option>$</option><option>€</option><option>£</option></select>
+    <input id="price" type="number" min="0" step="0.01" placeholder="Price" required>
+    <select id="per"><option value="month">per month</option><option value="year">per year</option><option value="week">per week</option></select>
+  </div>
+  <div class="row">
+    <input id="days" type="number" min="1" placeholder="Trial days">
+    <input id="date" type="date" required title="First charge date">
+  </div>
+  <input id="cancel" type="url" placeholder="Cancel page link (optional)">
+  <button class="primary" type="submit">Track it</button>
+</form>
+<main id="list"></main>
+<footer id="saved"></footer>
+<script src="popup.js"></script>
